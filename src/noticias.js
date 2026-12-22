@@ -9,10 +9,66 @@
      3) Ejecutar `npm run build` (genera /noticias/<slug>/ y /en/news/<slug>/
         y actualiza el sitemap) y hacer commit de todo junto.
    Cuerpo (body): texto = párrafo · "## texto" = subtítulo · arreglo = lista.
+   Opcional: en.image / en.og para usar otra imagen en inglés.
    validUntil: último día en que el aviso está vigente (AAAA-MM-DD).
    ───────────────────────────────────────────────────────────── */
 
 export const NEWS = [
+  {
+    "slug": "tramos-impuesto-renta-2027-costa-rica",
+    "date": "2026-12-22",
+    "validUntil": "2027-12-31",
+    "image": "/noticias/tramos-impuesto-renta-2027-costa-rica.jpg",
+    "og": "/noticias/og/tramos-impuesto-renta-2027-costa-rica.jpg",
+    "es": {
+      "category": "Impuesto sobre la Renta",
+      "title": "Hacienda publica los tramos de renta 2027: ajuste de 0,55%",
+      "summary": "El Decreto Ejecutivo N.º 46032-H fija los nuevos tramos y créditos fiscales que rigen a partir del 1 de enero de 2027.",
+      "body": [
+        "El 21 de diciembre de 2026 se publicó en el Alcance N.º 173 a La Gaceta N.º 241 el Decreto Ejecutivo N.º 46032-H, que actualiza en 0,55% los tramos y créditos del impuesto sobre la renta.",
+        "## Montos principales para 2027",
+        [
+          "Salario exento: hasta ₡923.000 mensuales.",
+          "Persona física con actividad lucrativa: exenta hasta ₡6.278.000 anuales.",
+          "Persona jurídica: escala reducida si la renta bruta no supera ₡119.829.000.",
+          "Créditos mensuales: ₡1.720 por hijo y ₡2.600 por cónyuge."
+        ],
+        "## ¿Qué debe hacer?",
+        "Los patronos deben actualizar la planilla antes del primer pago de enero. La declaración del periodo 2026, que vence en marzo de 2027, se calcula todavía con los tramos anteriores.",
+        "Las tablas completas, la comparación con 2026 y ejemplos de cálculo están en nuestro blog."
+      ],
+      "source": {
+        "label": "Decreto Ejecutivo N.º 46032-H, Alcance N.º 173 a La Gaceta N.º 241 (21 de diciembre de 2026)",
+        "url": "https://www.imprentanacional.go.cr/gaceta/"
+      },
+      "imageAlt": "Cuadro de tramos del impuesto sobre la renta 2027 en Costa Rica"
+    },
+    "en": {
+      "image": "/noticias/tramos-impuesto-renta-2027-costa-rica-en.jpg",
+      "og": "/noticias/og/tramos-impuesto-renta-2027-costa-rica-en.jpg",
+      "category": "Income Tax",
+      "title": "Costa Rica publishes the 2027 income tax brackets: 0.55% adjustment",
+      "summary": "Executive Decree No. 46032-H sets the new brackets and tax credits effective January 1, 2027.",
+      "body": [
+        "On December 21, 2026, Executive Decree No. 46032-H was published in Supplement No. 173 to La Gaceta No. 241, raising income tax brackets and credits by 0.55%.",
+        "## Key amounts for 2027",
+        [
+          "Exempt salary: up to ₡923,000 per month.",
+          "Self-employed individuals: exempt up to ₡6,278,000 per year.",
+          "Companies: reduced scale if gross income does not exceed ₡119,829,000.",
+          "Monthly credits: ₡1,720 per child and ₡2,600 for a spouse."
+        ],
+        "## What should you do?",
+        "Employers must update payroll before the first January payment. The 2026 return, due in March 2027, still uses the previous brackets.",
+        "The full tables, the comparison with 2026 and worked examples are on our blog."
+      ],
+      "source": {
+        "label": "Executive Decree No. 46032-H, Supplement No. 173 to La Gaceta No. 241 (December 21, 2026)",
+        "url": "https://www.imprentanacional.go.cr/gaceta/"
+      },
+      "imageAlt": "Table of Costa Rica's 2027 income tax brackets"
+    }
+  },
   {
     slug: "ampliacion-plazo-declaraciones-17-nov-2026",
     date: "2026-11-16",

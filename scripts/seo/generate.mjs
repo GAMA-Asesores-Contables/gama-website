@@ -296,12 +296,12 @@ function renderNewsItem(item, lang) {
   const ld = {
     "@context": "https://schema.org", "@type": "NewsArticle", headline: d.title, description: d.summary,
     inLanguage: lang === "es" ? "es-CR" : "en", datePublished: item.date, dateModified: item.date,
-    image: [`${DOMAIN}${item.og}`, `${DOMAIN}${item.image}`], mainEntityOfPage: `${DOMAIN}${url}`,
+    image: [`${DOMAIN}${d.og || item.og}`, `${DOMAIN}${d.image || item.image}`], mainEntityOfPage: `${DOMAIN}${url}`,
     author: { "@type": "Person", name: "Gustavo Monge Alemán", jobTitle: "Contador Público Autorizado", url: `${DOMAIN}/` },
     publisher: { "@type": "Organization", "@id": ORG_ID, name: "GAMA Asesores Contables", logo: { "@type": "ImageObject", url: `${DOMAIN}/favicon-192x192.png` } },
   };
   return (
-    head({ lang, title: `${d.title} | GAMA Asesores Contables`, desc: d.summary, url, alts: newsAlts(item), ogType: "article", image: `${DOMAIN}${item.og}`, ld: [crumbLd(crumbs), ld] }) +
+    head({ lang, title: `${d.title} | GAMA Asesores Contables`, desc: d.summary, url, alts: newsAlts(item), ogType: "article", image: `${DOMAIN}${d.og || item.og}`, ld: [crumbLd(crumbs), ld] }) +
     `<body class="gm-page">
 ${header(lang, NEWS_PATHS[altLang].item(item.slug))}
 <main class="gm-main">
@@ -310,7 +310,7 @@ ${header(lang, NEWS_PATHS[altLang].item(item.slug))}
 <p><span style="${NEWS_CSS}">${esc(d.category)}</span> &nbsp;<time datetime="${item.date}">${fmtNewsDate(item.date, lang)}</time> · <strong>${n.validUntil} ${fmtNewsDate(item.validUntil, lang)}</strong></p>
 <h1>${esc(d.title)}</h1>
 <p class="gm-lead">${esc(d.summary)}</p>
-<p style="text-align:center"><img src="${item.image}" alt="${esc(d.imageAlt)}" width="512" height="640" style="max-width:100%;height:auto;border:1px solid rgba(5,30,87,.15)"></p>
+<p style="text-align:center"><img src="${d.image || item.image}" alt="${esc(d.imageAlt)}" width="512" height="640" style="max-width:100%;height:auto;border:1px solid rgba(5,30,87,.15)"></p>
 ${renderNewsBody(d.body)}
 <p><strong>${n.source}:</strong> <a href="${d.source.url}" rel="noopener">${esc(d.source.label)}</a></p>
 <p style="font-size:.85rem;color:#7a7568"><em>${esc(n.disclaimer)}</em></p>

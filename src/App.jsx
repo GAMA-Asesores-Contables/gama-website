@@ -241,7 +241,7 @@ Desde 2018, TRIBU-CR reemplazó los formatos en papel y modernizó el cumplimien
 
 Los contribuyentes normales presentan dentro de los 15 días posteriores al cierre del mes fiscal. Los grandes contribuyentes siguen un cronograma específico publicado por la DGT. Los contribuyentes del régimen simplificado tienen plazos trimestrales.
 
-El incumplimiento de plazos genera intereses (1% mensual) y multas sobre el tributo adeudado.
+Presentar tarde genera una multa de medio salario base; pagar tarde, un 1% mensual hasta el 20% del impuesto, más intereses.
 
 ## Requisitos técnicos
 
@@ -261,7 +261,7 @@ El error más frecuente es presentar con certificado vencido, lo que genera rech
 
 ## Sanciones por incumplimiento
 
-La mora genera multa del 1% mensual sobre el impuesto. La omisión de declaración puede generar multas de hasta el 50% del tributo adeudado, más intereses. En casos graves y reiterados, la DGT puede ordenar clausura del negocio.
+La declaración presentada fuera de plazo tiene una multa de medio salario base (art. 79) y el pago tardío, un 1% mensual hasta el 20% del impuesto (art. 80 bis). Si una declaración omitida o inexacta deja impuesto sin pagar, la sanción es del 50% al 150% (art. 81), más intereses. En casos graves y reiterados, la DGT puede ordenar clausura del negocio.
 
 En GAMA Asesores gestionamos integralmente su cumplimiento en TRIBU-CR para que usted se enfoque en su negocio.`,
         },
@@ -293,7 +293,7 @@ Debe presentar su declaración antes del día 15 del mes siguiente al período d
 
 ## Errores que generan multas
 
-No documentar compras con factura autorizada impide deducir el crédito fiscal. Presentar fuera de plazo genera multa del 1% mensual. Incluir gastos personales como deducibles de negocio es causal de ajuste tributario y sanción.
+No documentar compras con factura autorizada impide deducir el crédito fiscal. Presentar la declaración fuera de plazo genera una multa de medio salario base (art. 79 del Código de Normas y Procedimientos Tributarios) y pagar tarde, un 1% mensual hasta el 20% del impuesto (art. 80 bis). Incluir gastos personales como deducibles de negocio es causal de ajuste tributario y sanción.
 
 ## Documentación obligatoria
 
@@ -878,6 +878,78 @@ Si su sociedad se inscribió recientemente, o no está seguro de si sus datos es
 
 Fuentes: Ley N.º 9416; Resolución Conjunta MH-DGT-RES-0020-2024 / DG-336-2024, artículo 8; Código de Normas y Procedimientos Tributarios, artículos 78 y 84 bis; Reglamento de Procedimiento Tributario (Decreto N.º 38277-H), artículo 22; Resoluciones MH-DGT-RES-0037-2025 (artículos 3 a 5) y MH-DGT-RES-0013-2025 (artículo 4); salario base 2026 de ₡462.200 (Consejo Superior del Poder Judicial, sesión N.º 113-2025).`,
         },
+        {
+          id: 16,
+          category: "Impuesto sobre la Renta",
+          date: "22 de diciembre, 2026",
+          title: "Impuesto sobre la renta 2027: nuevos tramos y créditos fiscales en Costa Rica",
+          summary: "El Decreto Ejecutivo N.º 46032-H actualiza en 0,55% los tramos de renta para salarios, personas físicas con actividades lucrativas y personas jurídicas. Rige desde el 1 de enero de 2027. Vea los montos, la comparación con 2026 y qué debe ajustar.",
+          content: `El Decreto Ejecutivo N.º 46032-H, publicado en el Alcance N.º 173 a La Gaceta N.º 241 del 21 de diciembre de 2026, actualiza los tramos y créditos fiscales del impuesto sobre la renta a partir del 1 de enero de 2027. El ajuste es de 0,55%, que corresponde a la variación del índice de precios al consumidor entre octubre de 2025 y octubre de 2026.
+
+## Salarios, pensiones y jubilaciones (monto mensual)
+
+• Hasta ₡923.000: exento
+• Más de ₡923.000 a ₡1.354.000: 10%
+• Más de ₡1.354.000 a ₡2.377.000: 15%
+• Más de ₡2.377.000 a ₡4.753.000: 20%
+• Más de ₡4.753.000: 25%
+
+Créditos mensuales: ₡1.720 por cada hijo y ₡2.600 por cónyuge.
+
+## Personas físicas con actividades lucrativas (renta imponible anual)
+
+• Hasta ₡6.278.000: exento
+• Más de ₡6.278.000 a ₡8.375.000: 10%
+• Más de ₡8.375.000 a ₡10.471.000: 15%
+• Más de ₡10.471.000 a ₡20.987.000: 20%
+• Más de ₡20.987.000: 25%
+
+Créditos anuales: ₡20.640 por cada hijo y ₡31.200 por cónyuge.
+
+## Personas jurídicas (renta neta anual)
+
+Si la renta bruta del periodo no supera ₡119.829.000, se aplica la escala reducida:
+
+• Hasta ₡5.652.000: 5%
+• Más de ₡5.652.000 a ₡8.479.000: 10%
+• Más de ₡8.479.000 a ₡11.305.000: 15%
+• Más de ₡11.305.000: 20%
+
+Si la renta bruta supera ₡119.829.000, la tarifa es del 30% sobre la renta neta.
+
+En las tres tablas escalonadas, cada porcentaje se aplica solamente sobre la parte que cae dentro de su tramo.
+
+## ¿Cuánto cambió respecto a 2026?
+
+• Salario exento (mensual): ₡918.000 → ₡923.000
+• Persona física con actividad lucrativa, exento (anual): ₡6.244.000 → ₡6.278.000
+• Límite de renta bruta, persona jurídica: ₡119.174.000 → ₡119.829.000
+• Crédito mensual por hijo / cónyuge: ₡1.710 / ₡2.590 → ₡1.720 / ₡2.600
+
+## El efecto en números
+
+Impuesto según la escala de 2026 y la de 2027, antes de créditos fiscales:
+
+• Salario de ₡1.500.000 mensuales: de ₡65.850 a ₡65.000 (diferencia: ₡850)
+• Persona física con actividad lucrativa, renta neta de ₡12.000.000 anuales: de ₡838.450 a ₡829.900 (diferencia: ₡8.550)
+• Sociedad bajo el límite, renta neta de ₡10.000.000: de ₡797.300 a ₡793.450 (diferencia: ₡3.850)
+
+El alivio es pequeño: el ajuste apenas compensa la inflación, por lo que no cambia de forma importante la planificación fiscal.
+
+## Lo que no debe confundir
+
+La declaración anual que se presenta a más tardar el 15 de marzo de 2027 corresponde al periodo 2026 y se calcula con los tramos de 2026 (Decreto N.º 45333-H). Los montos nuevos aplican a las rentas de 2027.
+
+## Qué hacer desde ya
+
+• Patronos: actualizar el sistema de planilla antes del primer pago de enero de 2027.
+• Independientes y empresas: usar los nuevos tramos en sus proyecciones de 2027.
+• Asalariados: verificar que su patrono esté aplicando los créditos por hijo y cónyuge que le correspondan.
+
+Si desea que revisemos su planilla o proyectemos su impuesto de 2027, escríbanos y con gusto le atendemos.
+
+Fuente: Decreto Ejecutivo N.º 46032-H, Alcance N.º 173 a La Gaceta N.º 241 del 21 de diciembre de 2026; Ley del Impuesto sobre la Renta N.º 7092, artículos 15, 33 y 34.`,
+        },
       ],
     },
     faq: {
@@ -891,7 +963,7 @@ Fuentes: Ley N.º 9416; Resolución Conjunta MH-DGT-RES-0020-2024 / DG-336-2024,
         { q: "¿Qué es TRIBU-CR?", a: "TRIBU-CR es la plataforma digital del Ministerio de Hacienda que reemplazó al ATV. Allí se gestionan todas las declaraciones, pagos y comunicaciones con Tributación. Toda empresa debe estar registrada." },
         { q: "¿Cuánto tarda implementar NIIF para PYMES?", a: "Para una empresa mediana con registros ordenados, entre 4 y 6 semanas. Con documentación desordenada puede tomar de 10 a 12 semanas. Incluye diagnóstico, políticas contables, estados comparativos y capacitación." },
         { q: "¿Pueden atenderme si estoy fuera de Costa Rica?", a: "Absolutamente. Atendemos clientes internacionales con operaciones en Costa Rica de forma 100% remota, en español e inglés. Ideal para inversionistas extranjeros y propietarios no residentes." },
-        { q: "¿Qué pasa si no presento una declaración a tiempo?", a: "La multa por omisión es del 2% mensual hasta el 20% del impuesto adeudado. Se cobran además intereses. En casos graves, Hacienda puede iniciar cobro judicial. Regularizar pronto siempre es más económico." },
+        { q: "¿Qué pasa si no presento una declaración a tiempo?", a: "Presentarla tarde u omitirla tiene una multa de medio salario base (₡231.100 en 2026, art. 79 del Código de Normas y Procedimientos Tributarios), con reducciones si se regulariza antes de que Hacienda actúe. Si además el impuesto se paga tarde, se suma un 1% por cada mes o fracción, hasta un máximo del 20% (arts. 80 y 80 bis), más intereses. Regularizar pronto siempre es más económico." },
         { q: "¿Qué documentos necesito para empezar?", a: "Cédula jurídica o física, acceso a TRIBU-CR, estados de cuenta bancarios, facturas electrónicas del período y declaraciones anteriores si las hay. Le guiamos paso a paso en el proceso de incorporación." },
       ],
     },
@@ -900,9 +972,9 @@ Fuentes: Ley N.º 9416; Resolución Conjunta MH-DGT-RES-0020-2024 / DG-336-2024,
       title: "Hacer Mal las Cosas Sale Muy Caro",
       subtitle: "El incumplimiento tributario tiene consecuencias reales. Estos son los riesgos que evitamos para nuestros clientes.",
       items: [
-        { icon: "⚖️", title: "Multas y Sanciones", text: "La multa por declaración tardía es del 2% mensual hasta el 20% del impuesto. Las omisiones pueden representar hasta el 50% del impuesto omitido más intereses moratorios." },
+        { icon: "⚖️", title: "Multas y Sanciones", text: "Declarar tarde: multa de medio salario base (art. 79 CNPT). Pagar tarde: 1% mensual hasta el 20% del impuesto (arts. 80 y 80 bis). Si por una declaración omitida o inexacta se deja de pagar impuesto, la sanción es del 50% y puede llegar al 100% o 150% en casos graves o muy graves (art. 81), además de intereses." },
         { icon: "🏛️", title: "Cobro Judicial", text: "Las deudas con Hacienda pasan a cobro judicial con honorarios adicionales, posible embargo de cuentas bancarias y bienes de la empresa." },
-        { icon: "🚫", title: "Bloqueo Registral", text: "Sin cumplimiento tributario, el Registro Nacional no inscribirá documentos: no traspasos, no cambios de representación, no certificaciones de ningún tipo." },
+        { icon: "🚫", title: "Bloqueo Registral", text: "Si la sociedad no presenta su declaración de renta, Hacienda no le habilita el cobro del impuesto a las personas jurídicas (Ley 9428). Sin poder pagarlo, queda morosa: el Registro Nacional le bloquea trámites e inscripciones y no emite su personería hasta que se ponga al día, y tampoco puede contratar con el Estado." },
         { icon: "📉", title: "Acceso al Crédito", text: "Los bancos exigen estar al día con Hacienda y CCSS para aprobar financiamiento. El incumplimiento cierra las puertas al crédito empresarial cuando más lo necesita." },
       ],
     },
@@ -1114,7 +1186,7 @@ Since 2018, TRIBU-CR replaced paper formats and modernized tax compliance. It is
 
 Normal contributors must file within 15 days after the end of the tax month. Large contributors follow a specific schedule published by the DGT. Simplified regime contributors have quarterly deadlines.
 
-Non-compliance generates interest (1% per month) and fines on the owed tax.
+Filing late carries a fine of half a base salary; paying late adds 1% per month up to 20% of the tax, plus interest.
 
 ## Technical requirements
 
@@ -1134,7 +1206,7 @@ The most frequent error is filing with an expired certificate, which causes auto
 
 ## Penalties for non-compliance
 
-Late filing generates a monthly penalty of 1% on the tax owed. Omission of declaration can generate fines of up to 50% of the owed tax, plus interest. In serious and repeated cases, the DGT can order business closure.
+A return filed late carries a fine of half a base salary (Art. 79), and late payment 1% per month up to 20% of the tax (Art. 80 bis). If an omitted or inaccurate return leaves tax unpaid, the penalty ranges from 50% to 150% (Art. 81), plus interest. In serious and repeated cases, the DGT can order business closure.
 
 At GAMA Advisors we comprehensively manage your TRIBU-CR compliance so you can focus on your business.`,
         },
@@ -1164,7 +1236,7 @@ You must file your declaration before the 15th of the month following the declar
 
 ## Errors that generate fines
 
-Not documenting purchases with an authorized invoice prevents deducting the tax credit. Filing after the deadline generates a monthly fine of 1%. Including personal expenses as business deductions is grounds for tax adjustment and penalty.
+Not documenting purchases with an authorized invoice prevents deducting the tax credit. Filing the return late carries a fine of half a base salary (Article 79 of the Tax Code), and paying late adds 1% per month up to 20% of the tax (Article 80 bis). Including personal expenses as business deductions is grounds for tax adjustment and penalty.
 
 ## Mandatory documentation
 
@@ -1722,6 +1794,78 @@ If your company was recently registered, or you are not sure whether your data i
 
 Sources: Law No. 9416; Joint Resolution MH-DGT-RES-0020-2024 / DG-336-2024, Article 8; Tax Rules and Procedures Code, Articles 78 and 84 bis; Tax Procedure Regulations (Decree No. 38277-H), Article 22; Resolutions MH-DGT-RES-0037-2025 (Articles 3 to 5) and MH-DGT-RES-0013-2025 (Article 4); 2026 base salary of ₡462,200 (Judicial Branch Superior Council, session No. 113-2025).`,
         },
+        {
+          id: 16,
+          category: "Income Tax",
+          date: "December 22, 2026",
+          title: "Costa Rica income tax 2027: new brackets and tax credits",
+          summary: "Executive Decree No. 46032-H raises the income tax brackets by 0.55% for salaries, self-employed individuals and companies, effective January 1, 2027. See the amounts, the comparison with 2026 and what you need to adjust.",
+          content: `Executive Decree No. 46032-H, published in Supplement No. 173 to La Gaceta No. 241 of December 21, 2026, updates Costa Rica's income tax brackets and tax credits from January 1, 2027. The adjustment is 0.55%, the change in the consumer price index between October 2025 and October 2026.
+
+## Salaries and pensions (monthly amount)
+
+• Up to ₡923,000: exempt
+• Over ₡923,000 to ₡1,354,000: 10%
+• Over ₡1,354,000 to ₡2,377,000: 15%
+• Over ₡2,377,000 to ₡4,753,000: 20%
+• Over ₡4,753,000: 25%
+
+Monthly credits: ₡1,720 per child and ₡2,600 for a spouse.
+
+## Self-employed individuals (annual taxable income)
+
+• Up to ₡6,278,000: exempt
+• Over ₡6,278,000 to ₡8,375,000: 10%
+• Over ₡8,375,000 to ₡10,471,000: 15%
+• Over ₡10,471,000 to ₡20,987,000: 20%
+• Over ₡20,987,000: 25%
+
+Annual credits: ₡20,640 per child and ₡31,200 for a spouse.
+
+## Companies (annual net income)
+
+If gross income for the period does not exceed ₡119,829,000, the reduced scale applies:
+
+• Up to ₡5,652,000: 5%
+• Over ₡5,652,000 to ₡8,479,000: 10%
+• Over ₡8,479,000 to ₡11,305,000: 15%
+• Over ₡11,305,000: 20%
+
+If gross income exceeds ₡119,829,000, the rate is 30% on net income.
+
+In all three progressive tables, each rate applies only to the portion that falls within its bracket.
+
+## What changed compared with 2026?
+
+• Exempt salary (monthly): ₡918,000 → ₡923,000
+• Self-employed exempt bracket (annual): ₡6,244,000 → ₡6,278,000
+• Gross income cap for companies: ₡119,174,000 → ₡119,829,000
+• Monthly credit per child / spouse: ₡1,710 / ₡2,590 → ₡1,720 / ₡2,600
+
+## The effect in numbers
+
+Tax under the 2026 and 2027 scales, before tax credits:
+
+• Monthly salary of ₡1,500,000: from ₡65,850 to ₡65,000 (difference: ₡850)
+• Self-employed individual, annual net income of ₡12,000,000: from ₡838,450 to ₡829,900 (difference: ₡8,550)
+• Company under the cap, net income of ₡10,000,000: from ₡797,300 to ₡793,450 (difference: ₡3,850)
+
+The relief is small: the adjustment barely offsets inflation, so it does not materially change tax planning.
+
+## Do not mix up the years
+
+The annual return due by March 15, 2027 covers fiscal year 2026 and uses the 2026 brackets (Decree No. 45333-H). The new amounts apply to 2027 income.
+
+## What to do now
+
+• Employers: update payroll before the first January 2027 payment.
+• Self-employed and companies: use the new brackets in your 2027 projections.
+• Employees: check that your employer applies the child and spouse credits you are entitled to.
+
+If you would like us to review your payroll or project your 2027 tax, write to us.
+
+Sources: Executive Decree No. 46032-H, Supplement No. 173 to La Gaceta No. 241 of December 21, 2026; Income Tax Law No. 7092, Articles 15, 33 and 34.`,
+        },
       ],
     },
     faq: {
@@ -1735,7 +1879,7 @@ Sources: Law No. 9416; Joint Resolution MH-DGT-RES-0020-2024 / DG-336-2024, Arti
         { q: "What is TRIBU-CR?", a: "TRIBU-CR is the Ministry of Finance's digital platform that replaced the old ATV system. All declarations, payments and communications with the Tax Authority are managed there. Every company must be registered." },
         { q: "How long does IFRS for SMEs implementation take?", a: "For a mid-sized company with organized records: 4 to 6 weeks. With disorganized documentation it may take 10 to 12 weeks. Includes gap analysis, accounting policies, comparative statements and team training." },
         { q: "Can you serve me if I'm outside Costa Rica?", a: "Absolutely. We serve international clients with operations in Costa Rica 100% remotely, in Spanish and English. Ideal for foreign investors and non-resident property owners." },
-        { q: "What happens if I miss a tax filing?", a: "The penalty is 2% per month up to 20% of the tax owed, plus interest. In serious cases, Hacienda can initiate judicial collection. Regularizing quickly is always cheaper." },
+        { q: "What happens if I miss a tax filing?", a: "Filing late or not filing carries a fine of half a base salary (₡231,100 in 2026, Article 79 of the Tax Rules and Procedures Code), with reductions if you fix it before the Tax Authority acts. If the tax is also paid late, a further 1% per month or fraction applies, up to 20% (Articles 80 and 80 bis), plus interest. Fixing it early is always cheaper." },
         { q: "What documents do I need to start?", a: "Legal ID or business registration number, TRIBU-CR access, bank statements, electronic invoices for the period, and prior declarations if available. We guide you step by step." },
       ],
     },
@@ -1744,9 +1888,9 @@ Sources: Law No. 9416; Joint Resolution MH-DGT-RES-0020-2024 / DG-336-2024, Arti
       title: "Doing Things Wrong Is Very Expensive",
       subtitle: "Tax non-compliance has real consequences. These are the risks we prevent for our clients.",
       items: [
-        { icon: "⚖️", title: "Fines & Penalties", text: "Late filing penalty is 2% per month up to 20% of the tax owed. Omissions can represent up to 50% of the omitted tax plus interest charges." },
+        { icon: "⚖️", title: "Fines & Penalties", text: "Late filing: half a base salary (Art. 79 of the Tax Code). Late payment: 1% per month up to 20% of the tax (Arts. 80 and 80 bis). If an omitted or inaccurate return leaves tax unpaid, the penalty is 50% and can reach 100% or 150% in serious or very serious cases (Art. 81), plus interest." },
         { icon: "🏛️", title: "Judicial Collection", text: "Tax debts move to judicial collection with additional legal fees, possible bank account garnishments and business asset seizures." },
-        { icon: "🚫", title: "Registry Blocks", text: "Without tax compliance, the National Registry won't process any documents for your company: no transfers, no management changes, no certifications." },
+        { icon: "🚫", title: "Registry Blocks", text: "If a company does not file its income tax return, the Tax Authority does not make the legal entity tax (Law 9428) available for payment. Unable to pay it, the company falls into arrears: the National Registry blocks its filings and registrations and will not certify its standing until it is up to date, and it cannot contract with the State." },
         { icon: "📉", title: "Credit Access", text: "Banks require being current with Hacienda and CCSS to approve financing. Non-compliance closes doors to business credit when you need it most." },
       ],
     },
@@ -1980,7 +2124,7 @@ For questions about this policy or to exercise your rights: GAMA CPA y Asesoría
 
 ## מועדי הגשה
 
-הדוח החודשי מוגש עד ה-15 לחודש שאחרי. הגשה מאוחרת גוררת קנס של 2% לחודש ועד ל-20%.
+הדוח החודשי מוגש עד ה-15 לחודש שאחרי. הגשה מאוחרת גוררת קנס בגובה מחצית משכורת בסיס (סעיף 79), ותשלום מאוחר קנס של 1% לחודש עד 20% מהמס (סעיף 80 bis).
 
 ב-GAMA Asesores אנו מנהלים את כל חישובי ה-IVA ודואגים לעמידה בלוחות הזמנים.`,
         },
@@ -2379,6 +2523,78 @@ RTBF: 20 ימי עסקים מהרישום או מהקצאת מספר התאגי�
 
 מקורות: חוק מס' 9416; החלטה משותפת MH-DGT-RES-0020-2024 / DG-336-2024, סעיף 8; קוד כללי ונהלי המס, סעיפים 78 ו-84 bis; תקנות הליך המס (צו מס' 38277-H), סעיף 22; החלטות MH-DGT-RES-0037-2025 (סעיפים 3 עד 5) ו-MH-DGT-RES-0013-2025 (סעיף 4); שכר הבסיס לשנת 2026 בסך ₡462,200 (המועצה העליונה של הרשות השופטת, ישיבה מס' 113-2025).`,
         },
+        {
+          id: 16,
+          category: "מס הכנסה",
+          date: "22 בדצמבר, 2026",
+          title: "מס הכנסה 2027 בקוסטה ריקה: מדרגות וזיכויי מס חדשים",
+          summary: "צו ממשלתי מס' 46032-H מעדכן ב-0.55% את מדרגות מס ההכנסה לשכירים, לעצמאים ולחברות, החל מ-1 בינואר 2027. כאן הסכומים, ההשוואה ל-2026 ומה צריך לעדכן.",
+          content: `צו ממשלתי מס' 46032-H, שפורסם בנספח 173 ל-La Gaceta מס' 241 מיום 21 בדצמבר 2026, מעדכן את מדרגות וזיכויי מס ההכנסה בקוסטה ריקה החל מ-1 בינואר 2027. העדכון הוא בשיעור 0.55%, בהתאם לשינוי במדד המחירים לצרכן בין אוקטובר 2025 לאוקטובר 2026.
+
+## שכר וקצבאות (סכום חודשי)
+
+• עד ₡923,000: פטור
+• מעל ₡923,000 ועד ₡1,354,000: 10%
+• מעל ₡1,354,000 ועד ₡2,377,000: 15%
+• מעל ₡2,377,000 ועד ₡4,753,000: 20%
+• מעל ₡4,753,000: 25%
+
+זיכויים חודשיים: ₡1,720 לכל ילד ו-₡2,600 לבן או בת זוג.
+
+## עצמאים (הכנסה חייבת שנתית)
+
+• עד ₡6,278,000: פטור
+• מעל ₡6,278,000 ועד ₡8,375,000: 10%
+• מעל ₡8,375,000 ועד ₡10,471,000: 15%
+• מעל ₡10,471,000 ועד ₡20,987,000: 20%
+• מעל ₡20,987,000: 25%
+
+זיכויים שנתיים: ₡20,640 לכל ילד ו-₡31,200 לבן או בת זוג.
+
+## חברות (הכנסה שנתית נטו)
+
+כאשר ההכנסה ברוטו בתקופה אינה עולה על ₡119,829,000, חלה הטבלה המופחתת:
+
+• עד ₡5,652,000: 5%
+• מעל ₡5,652,000 ועד ₡8,479,000: 10%
+• מעל ₡8,479,000 ועד ₡11,305,000: 15%
+• מעל ₡11,305,000: 20%
+
+כאשר ההכנסה ברוטו עולה על ₡119,829,000, שיעור המס הוא 30% על ההכנסה נטו.
+
+בשלוש הטבלאות המדורגות, כל שיעור חל רק על החלק שנמצא בתוך המדרגה שלו.
+
+## מה השתנה לעומת 2026?
+
+• שכר פטור (חודשי): ₡918,000 → ₡923,000
+• עצמאים, מדרגה פטורה (שנתי): ₡6,244,000 → ₡6,278,000
+• תקרת הכנסה ברוטו לחברה: ₡119,174,000 → ₡119,829,000
+• זיכוי חודשי לילד / לבן זוג: ₡1,710 / ₡2,590 → ₡1,720 / ₡2,600
+
+## ההשפעה במספרים
+
+המס לפי טבלת 2026 לעומת 2027, לפני זיכויים:
+
+• שכר חודשי של ₡1,500,000: מ-₡65,850 ל-₡65,000 (הפרש: ₡850)
+• עצמאי, הכנסה שנתית נטו של ₡12,000,000: מ-₡838,450 ל-₡829,900 (הפרש: ₡8,550)
+• חברה מתחת לתקרה, הכנסה נטו של ₡10,000,000: מ-₡797,300 ל-₡793,450 (הפרש: ₡3,850)
+
+ההקלה קטנה: העדכון בקושי מקזז את האינפלציה.
+
+## לא לבלבל בין השנים
+
+הדוח השנתי שמוגש עד 15 במרץ 2027 מתייחס לשנת 2026 ומחושב לפי מדרגות 2026 (צו מס' 45333-H). הסכומים החדשים חלים על הכנסות 2027.
+
+## מה לעשות עכשיו
+
+• מעסיקים: לעדכן את מערכת השכר לפני תשלום ינואר 2027.
+• עצמאים וחברות: להשתמש במדרגות החדשות בתחזיות 2027.
+• שכירים: לוודא שהמעסיק מחיל את הזיכויים המגיעים לכם.
+
+אם תרצו שנבדוק את תלוש השכר או נעריך את המס ל-2027, כתבו לנו.
+
+מקורות: צו ממשלתי מס' 46032-H, נספח 173 ל-La Gaceta מס' 241 מיום 21 בדצמבר 2026; חוק מס ההכנסה מס' 7092, סעיפים 15, 33 ו-34.`,
+        },
       ],
     },
     faq: {
@@ -2392,7 +2608,7 @@ RTBF: 20 ימי עסקים מהרישום או מהקצאת מספר התאגי�
         { q: "מה זה TRIBU-CR?", a: "TRIBU-CR היא הפלטפורמה הדיגיטלית של משרד האוצר. כל הגשת דוחות, תשלומים ותקשורת עם רשות המסים מנוהלים שם. כל חברה חייבת להיות רשומה." },
         { q: "כמה זמן לוקחת הטמעת IFRS?", a: "לחברה בינונית עם רישומים מסודרים: 4 עד 6 שבועות. עם תיעוד לא מסודר עשוי לקחת 10 עד 12 שבועות. כולל אבחון, מדיניות חשבונאית, דוחות השוואתיים והכשרת צוות." },
         { q: "האם אפשר לקבל שירות מחוץ לקוסטה ריקה?", a: "בהחלט. אנו משרתים לקוחות בינלאומיים עם פעילות בקוסטה ריקה 100% מרחוק, בספרדית ובאנגלית. אידיאלי למשקיעים זרים ובעלי נכסים שאינם תושבים." },
-        { q: "מה קורה אם אני לא מגיש הצהרה בזמן?", a: "הקנס הוא 2% לחודש עד 20% מהמס שלא שולם, בתוספת ריבית. במקרים חמורים, Hacienda יכולה לפתוח בהליכי גבייה שיפוטית. הסדרה מוקדמת תמיד זולה יותר." },
+        { q: "מה קורה אם אני לא מגיש הצהרה בזמן?", a: "על הגשה מאוחרת או אי-הגשה מוטל קנס בגובה מחצית משכורת בסיס (₡231,100 בשנת 2026, סעיף 79 לקוד הכללים וההליכים בענייני מס), עם הפחתות אם מסדירים לפני ש-Hacienda פועלת. אם גם המס משולם באיחור, נוסף קנס של 1% לכל חודש או חלק ממנו, עד 20% (סעיפים 80 ו-80 bis), בתוספת ריבית. הסדרה מוקדמת תמיד זולה יותר." },
         { q: "אילו מסמכים צריך כדי להתחיל?", a: "מספר חברה או ת.ז, גישה ל-TRIBU-CR, דפי חשבון בנק, חשבוניות אלקטרוניות לתקופה ודוחות קודמים אם קיימים. אנו מנחים אתכם בכל שלב." },
       ],
     },
@@ -2401,9 +2617,9 @@ RTBF: 20 ימי עסקים מהרישום או מהקצאת מספר התאגי�
       title: "לעשות דברים בצורה שגויה יוצא ביוקר",
       subtitle: "לאי-ציות מיסויי יש השלכות אמיתיות. אלה הסיכונים שאנו מונעים ללקוחותינו.",
       items: [
-        { icon: "⚖️", title: "קנסות וסנקציות", text: "הקנס על הגשה מאוחרת הוא 2% לחודש עד 20% מהמס. השמטות עלולות להגיע ל-50% מהמס שהושמט בתוספת ריבית." },
+        { icon: "⚖️", title: "קנסות וסנקציות", text: "הגשה מאוחרת: קנס בגובה מחצית משכורת בסיס (סעיף 79). תשלום מאוחר: 1% לחודש עד 20% מהמס (סעיפים 80 ו-80 bis). אם בשל הצהרה חסרה או שגויה לא שולם מס, הקנס הוא 50% ועשוי להגיע ל-100% או 150% במקרים חמורים או חמורים מאוד (סעיף 81), בתוספת ריבית." },
         { icon: "🏛️", title: "גבייה שיפוטית", text: "חובות מס עוברים לגבייה שיפוטית עם שכ״ט נוסף, עיקול אפשרי של חשבונות בנק ונכסי החברה." },
-        { icon: "🚫", title: "חסימת מרשם", text: "ללא ציות מיסויי, מרשם החברות לא יעבד שום מסמך: לא העברות, לא שינויי ייצוג, לא אישורים." },
+        { icon: "🚫", title: "חסימת מרשם", text: "אם החברה אינה מגישה את דוח מס ההכנסה, רשות המס אינה פותחת לה את התשלום של מס התאגידים (חוק 9428). בלי אפשרות לשלם, החברה נכנסת לפיגור: המרשם הלאומי חוסם את הטיפול במסמכיה ורישומם ואינו מנפיק אישור ייצוג עד להסדרת החובות, והיא גם לא יכולה להתקשר עם המדינה." },
         { icon: "📉", title: "גישה לאשראי", text: "הבנקים דורשים להיות עדכניים עם Hacienda ו-CCSS לאישור מימון. אי-ציות סוגר את דלתות האשראי העסקי." },
       ],
     },
@@ -3101,7 +3317,7 @@ function NewsList({ lang, onRead }) {
                 onMouseLeave={e => { e.currentTarget.style.boxShadow="0 2px 16px rgba(5,30,87,0.08)"; e.currentTarget.style.transform="none"; }}
                 onClick={() => onRead(it)}
               >
-                <img src={it.og} alt={d.imageAlt} loading="lazy" onError={e => { e.currentTarget.style.display="none"; }} style={{ width:"100%", aspectRatio:"1200 / 630", objectFit:"cover", display:"block", background:C.navy }}/>
+                <img src={d.og || it.og} alt={d.imageAlt} loading="lazy" onError={e => { e.currentTarget.style.display="none"; }} style={{ width:"100%", aspectRatio:"1200 / 630", objectFit:"cover", display:"block", background:C.navy }}/>
                 <div style={{ padding:"28px 28px 24px" }}>
                   <div style={{ display:"flex", alignItems:"center", justifyContent:"center", flexWrap:"wrap", gap:10, marginBottom:16 }}>
                     <span style={{ background:C.navy, color:C.yellow, fontFamily:"'Montserrat',sans-serif", fontSize:"0.68rem", fontWeight:700, letterSpacing:"0.12em", textTransform:"uppercase", padding:"3px 10px", borderRadius:2 }}>{d.category}</span>
@@ -3149,7 +3365,7 @@ function NewsView({ item, lang, onBack }) {
         </div>
 
         <div style={{ textAlign:"center", marginBottom:32 }}>
-          <img src={item.image} alt={d.imageAlt} onError={e => { e.currentTarget.style.display="none"; }} style={{ maxWidth:"100%", width:420, height:"auto", border:"1px solid rgba(5,30,87,0.15)", boxShadow:"0 4px 20px rgba(5,30,87,0.12)" }}/>
+          <img src={d.image || item.image} alt={d.imageAlt} onError={e => { e.currentTarget.style.display="none"; }} style={{ maxWidth:"100%", width:420, height:"auto", border:"1px solid rgba(5,30,87,0.15)", boxShadow:"0 4px 20px rgba(5,30,87,0.12)" }}/>
         </div>
 
         <div lang={lk}><NewsBody blocks={d.body}/></div>

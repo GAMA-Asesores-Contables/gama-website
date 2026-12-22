@@ -188,7 +188,7 @@
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/noticias/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/"/>
@@ -197,12 +197,30 @@
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/en/news/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/"/>
+  </url>
+  <url>
+    <loc>https://gamacpa-asesores.com/noticias/tramos-impuesto-renta-2027-costa-rica/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/tramos-impuesto-renta-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/tramos-impuesto-renta-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/tramos-impuesto-renta-2027-costa-rica/"/>
+  </url>
+  <url>
+    <loc>https://gamacpa-asesores.com/en/news/tramos-impuesto-renta-2027-costa-rica/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/tramos-impuesto-renta-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/tramos-impuesto-renta-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/tramos-impuesto-renta-2027-costa-rica/"/>
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/noticias/ampliacion-plazo-declaraciones-17-nov-2026/</loc>
@@ -297,6 +315,12 @@
   <url>
     <loc>https://gamacpa-asesores.com/blog/sociedades-nuevas-rtbf-tribu-cr-plazos.html</loc>
     <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gamacpa-asesores.com/blog/tramos-impuesto-renta-2027-costa-rica.html</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
