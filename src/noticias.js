@@ -15,6 +15,65 @@
 
 export const NEWS = [
   {
+    "slug": "registro-sinpe-movil-rut-2027",
+    "date": "2026-12-28",
+    "validUntil": "2028-01-18",
+    "image": "/noticias/registro-sinpe-movil-rut-2027.jpg",
+    "og": "/noticias/og/registro-sinpe-movil-rut-2027.jpg",
+    "es": {
+      "category": "Administración Tributaria",
+      "title": "SINPE Móvil en el RUT: rige el 18 de enero de 2027 y los inscritos tienen hasta el 18 de enero de 2028",
+      "summary": "Hacienda ya reglamentó el registro en TRIBU-CR de los números SINPE Móvil que se usan para cobrar. Una fe de erratas corrigió el cómputo del plazo de doce meses.",
+      "body": [
+        "La resolución MH-DGT-RES-0037-2026 definió cómo registrar en el Registro Único Tributario (RUT) los números SINPE Móvil utilizados como medio de pago en una actividad económica.",
+        "## Lo esencial",
+        [
+          "Rige desde el 18 de enero de 2027.",
+          "Contribuyentes ya inscritos: hasta el 18 de enero de 2028.",
+          "Inscripciones desde el 18 de enero de 2027: el número se registra al inscribirse.",
+          "Multa (art. 83 CNPT): 2% de los ingresos brutos, mínimo ₡1.386.600 y máximo ₡46.220.000.",
+          "Los números de uso solo personal no se registran. No es un impuesto nuevo."
+        ],
+        "## ¿Qué debe hacer?",
+        "Haga el inventario de los números con los que cobra, separe los personales de los del negocio y concilie esos cobros con sus declaraciones.",
+        "Ya lo comprobamos: TRIBU-CR ya incorpora el apartado para el registro.",
+        "La actualización del RUT es un servicio con costo adicional: escríbanos y le cotizamos. La explicación completa está en nuestro blog."
+      ],
+      "imageAlt": "Aviso de GAMA sobre el registro del número SINPE Móvil en el RUT",
+      "source": {
+        "label": "Resolución MH-DGT-RES-0037-2026, La Gaceta N.º 221 (20 de noviembre de 2026); fe de erratas en La Gaceta N.º 229 (3 de diciembre de 2026)",
+        "url": "https://www.imprentanacional.go.cr/pub/2026/11/20/COMP_20_11_2026.pdf"
+      }
+    },
+    "en": {
+      "image": "/noticias/registro-sinpe-movil-rut-2027-en.jpg",
+      "og": "/noticias/og/registro-sinpe-movil-rut-2027-en.jpg",
+      "category": "Tax Administration",
+      "title": "Costa Rica: register business SINPE Móvil numbers from January 18, 2027; deadline January 18, 2028",
+      "summary": "Hacienda has now regulated how to register in TRIBU-CR the SINPE Móvil numbers used to collect payments. An errata notice corrected the twelve-month deadline.",
+      "body": [
+        "Resolution MH-DGT-RES-0037-2026 sets how to register in the Single Taxpayer Registry (RUT) the SINPE Móvil numbers used as a payment method in an economic activity.",
+        "## The essentials",
+        [
+          "In force from January 18, 2027.",
+          "Already registered taxpayers: until January 18, 2028.",
+          "Registrations from January 18, 2027: the number is added at registration.",
+          "Penalty (Art. 83, Tax Code): 2% of gross income, minimum ₡1,386,600 and maximum ₡46,220,000.",
+          "Strictly personal numbers are not registered. This is not a new tax."
+        ],
+        "## What should you do?",
+        "List the numbers you collect with, separate personal from business lines and reconcile those collections with your tax returns.",
+        "We have checked it: TRIBU-CR already shows the registration section.",
+        "Updating your RUT is billed separately: ask us for a quote. The full explanation is in our blog."
+      ],
+      "imageAlt": "GAMA notice on registering SINPE Móvil numbers in the tax registry",
+      "source": {
+        "label": "Resolution MH-DGT-RES-0037-2026, La Gaceta No. 221 (November 20, 2026); errata notice in La Gaceta No. 229 (December 3, 2026)",
+        "url": "https://www.imprentanacional.go.cr/pub/2026/11/20/COMP_20_11_2026.pdf"
+      }
+    }
+  },
+  {
     "slug": "buzon-hacendario-2027-costa-rica",
     "date": "2026-12-28",
     "validUntil": "2027-12-31",

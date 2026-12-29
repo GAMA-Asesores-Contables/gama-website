@@ -782,47 +782,61 @@ Fuentes: Ministerio de Hacienda, Anexos y Estructuras v4.4 (bitácora de ajustes
           id: 14,
                   category: "Administración Tributaria",
           date: "20 de octubre, 2026",
-          title: "Registro obligatorio de números SINPE Móvil ante Hacienda: lo que debe saber y cómo prepararse",
-          summary: "El Decreto Ejecutivo N.º 45953-H obliga a los contribuyentes que cobran por SINPE Móvil en su actividad económica a registrar sus números en el RUT. Explicamos a quién aplica, los plazos, la sanción y qué hacer desde ya.",
-          content: `El 16 de octubre de 2026 se publicó en el Alcance N.º 139 a La Gaceta N.º 196 el Decreto Ejecutivo N.º 45953-H, que modifica el Reglamento del Procedimiento Tributario (Decreto N.º 38277-H) y establece una nueva obligación formal: registrar ante el Ministerio de Hacienda los números de teléfono SINPE Móvil que se utilicen para cobrar en una actividad económica. El decreto rige desde su publicación.
+          title: "SINPE Móvil en el RUT: desde el 18 de enero de 2027 y con plazo hasta el 18 de enero de 2028",
+          summary: "La resolución MH-DGT-RES-0037-2026 ya fijó cómo y cuándo registrar en TRIBU-CR los números SINPE Móvil que se usan para cobrar. Explicamos a quién aplica, los plazos corregidos, la multa y qué hacer.",
+          content: `Actualizado el 28 de diciembre de 2026. La resolución que estaba pendiente ya se publicó: MH-DGT-RES-0037-2026, en La Gaceta N.º 221 del 20 de noviembre de 2026. Rige desde el 18 de enero de 2027 y fue corregida por una fe de erratas en La Gaceta N.º 229 del 3 de diciembre de 2026.
 
-## ¿Qué dispone el decreto?
+## ¿Qué obliga a hacer?
 
-Se adiciona un inciso 3) al artículo 22 del Reglamento del Procedimiento Tributario. Los contribuyentes que utilicen SINPE Móvil como medio de pago en el ejercicio de su actividad económica deberán registrar en el Registro Único Tributario (RUT) el o los números de teléfono vinculados a una cuenta bancaria, tanto al inscribirse como cuando modifiquen sus datos, conforme a lo que disponga una resolución general de la Administración Tributaria.
+El Decreto Ejecutivo N.º 45953-H agregó al artículo 22 del Reglamento de Procedimiento Tributario la obligación de registrar en el Registro Único Tributario (RUT) el o los números SINPE Móvil que se usen como medio de pago en una actividad económica. La resolución incorpora el campo en los formularios de inscripción y de modificación de datos. El trámite se hace en TRIBU-CR o de forma presencial.
 
 ## ¿A quién le aplica?
 
-A toda persona física o jurídica que reciba cobros de su negocio, profesión o servicio por SINPE Móvil: comercios, profesionales independientes, emprendedores, prestadores de servicios, alquileres y ventas por redes sociales. Lo determinante no es el tamaño del negocio, sino que el número se use para cobrar dentro de la actividad económica. El mismo número usado únicamente para fines personales queda fuera del alcance.
+A personas físicas y jurídicas que cobren su negocio, profesión o servicio por SINPE Móvil: comercios, profesionales independientes, emprendedores, prestadores de servicios, alquileres y ventas por redes sociales. No se fija un límite de números: se registran todos los que se usen para cobrar. Un número de uso exclusivamente personal queda fuera; uno de uso mixto, que también recibe cobros del negocio, debe registrarse.
 
-## ¿Por qué lo hace Hacienda?
+## Plazos
 
-El propio decreto lo explica en sus considerandos: a mayo de 2026 existían 4.801.297 suscripciones activas de SINPE Móvil y en 2025 se transaron aproximadamente ₡12,5 billones por esta vía. Hacienda busca identificar y cruzar la información de los cobros electrónicos con lo declarado por cada contribuyente.
+Si usted ya está inscrito al 18 de enero de 2027, tiene doce meses, contados desde esa fecha: hasta el 18 de enero de 2028. Si se inscribe a partir del 18 de enero de 2027, registra el número desde la inscripción. Los cambios posteriores se comunican dentro del plazo ordinario para modificar datos en el RUT.
 
-## Plazos: qué rige hoy y qué viene
+Atención: el texto original contaba los doce meses desde la publicación, lo que llevaba al 20 de noviembre de 2027. La fe de erratas corrigió ese punto. Todavía circulan notas con la fecha anterior.
 
-El decreto ya está vigente, pero su aplicación práctica depende de una resolución general que aún no se ha emitido. El Transitorio I fija lo siguiente. Hacienda tiene un máximo de tres meses, contados desde la vigencia del decreto, para adaptar el RUT y emitir la resolución general, es decir, a más tardar en enero de 2027. Los contribuyentes que ya están inscritos tendrán doce meses, contados desde la vigencia de esa resolución, para actualizar su información. Quienes se inscriban después deberán incluir los números desde su inscripción.
+## Multa por incumplir
 
-## Sanción por incumplimiento
+El incumplimiento se sanciona conforme al artículo 83 del Código de Normas y Procedimientos Tributarios: 2% de los ingresos brutos del período del impuesto sobre la renta anterior a la infracción, con un mínimo de 3 y un máximo de 100 salarios base. Con el salario base de ₡462.200, vigente en 2026 y confirmado para 2027, el rango va de ₡1.386.600 a ₡46.220.000. Si no se conocen los ingresos brutos, la norma prevé 10 salarios base (₡4.622.000). Los montos son de referencia, porque se aplica el salario base vigente al momento de la infracción, y la multa no es automática: requiere el procedimiento sancionador del artículo 150.
 
-Vencidos los plazos, no registrar los números constituye una infracción sancionable conforme al artículo 83 del Código de Normas y Procedimientos Tributarios: una multa equivalente al 2% de los ingresos brutos del período del impuesto sobre la renta anterior a la infracción, con un mínimo de 3 y un máximo de 100 salarios base. Con el salario base de 2026 (₡462.200), esto equivale a un mínimo de ₡1.386.600 y un máximo de ₡46.220.000.
+El Colegio de Contadores Públicos pidió en la consulta del decreto una sanción menor. La norma final mantiene el artículo 83.
 
-## Qué hacer desde ya
+## Lo que no es
 
-Aunque el plazo para actualizar el RUT todavía no corre, conviene adelantar el trabajo para evitar presiones de último momento. Le recomendamos lo siguiente. Primero, haga un inventario de todos los números SINPE Móvil que usa para cobrar en su negocio y de la cuenta bancaria a la que está vinculado cada uno. Segundo, separe los números personales de los comerciales, de modo que el uso del número sea coherente con la actividad que declara. Tercero, verifique que los ingresos recibidos por SINPE Móvil estén reflejados en su contabilidad y en sus declaraciones de IVA y renta, porque el cruce de información será más sencillo para la Administración. Cuarto, esté atento a la resolución general de Hacienda, que definirá el procedimiento exacto, el formulario y la fecha de inicio del plazo de doce meses.
+No es un impuesto nuevo. No existe un límite legal de cantidad o monto de transferencias ligado a este registro. Registrar el número tampoco da a Hacienda acceso libre a sus cuentas bancarias: el secreto bancario sigue sujeto a sus reglas. Lo que sí cambia es que la Administración podrá relacionar con más facilidad los cobros con lo declarado.
+
+## Qué recomendamos hacer ahora
+
+Primero, haga el inventario de los números con los que cobra, con el titular y la cuenta bancaria vinculada a cada uno. Segundo, separe el número del negocio del número personal. Tercero, concilie los cobros por SINPE Móvil con sus ventas facturadas y con sus declaraciones de IVA y renta, desde antes de registrar. Cuarto, si el número del negocio está a nombre de un socio, familiar o empleado y los cobros son de una sociedad, ordénelo antes de registrar. Quinto, no lo deje para enero de 2028: registre en cuanto TRIBU-CR habilite el campo.
 
 ## Preguntas frecuentes
 
-¿Debo registrar mi número ya? Todavía no es posible, pues Hacienda debe adaptar el RUT y emitir la resolución general. Lo prudente es preparar la información desde ahora.
+¿Puedo registrarlo ya? Sí. Ya lo comprobamos: TRIBU-CR ya incorpora el apartado en el Registro Único Tributario. La obligación rige desde el 18 de enero de 2027.
 
-¿Si cobro con SINPE Móvil desde mi número personal también debo registrarlo? Si ese número recibe cobros de su actividad económica, sí. Por eso recomendamos separar los números personales de los comerciales.
+¿Hay un límite de transferencias antes de tener que registrar? No. Las cifras de 150 transferencias mensuales o cinco diarias que circulan no están en la norma: lo que importa es si el número se usa para cobrar en su actividad.
 
-¿Qué pasa si tengo varios números? Deberá registrar todos los que utilice como medio de pago en su actividad, cada uno vinculado a su cuenta bancaria.
+## Cómo se relaciona con la factura electrónica
 
-¿Esto significa un impuesto nuevo? No. Es una obligación formal de información; no crea un tributo. Sin embargo, mejora la capacidad de Hacienda para contrastar lo que usted cobra con lo que declara.
+La factura electrónica ya identifica el pago por SINPE Móvil con el código 06, lo que permite comparar lo facturado con lo cobrado. Una diferencia no prueba por sí sola una venta omitida: hay que conciliar créditos, anticipos, pagos parciales, devoluciones y depósitos personales.
 
-Si desea que revisemos su caso, identifiquemos los números que debe registrar y ordenemos sus ingresos antes de que Hacienda emita la resolución, escríbanos y con gusto le atendemos.
+## Una discusión abierta sobre la multa
 
-Fuente: Decreto Ejecutivo N.º 45953-H, Alcance N.º 139 a La Gaceta N.º 196 del 16 de octubre de 2026; artículo 83 del Código de Normas y Procedimientos Tributarios.`,
+Como se calcula sobre ingresos brutos y no sobre utilidades, en negocios de margen bajo su peso puede ser muy alto. A nuestro criterio, su proporcionalidad es discutible y debe analizarse en cada caso. Mientras no exista un criterio distinto, lo prudente es cumplir en plazo.
+
+¿Debo registrar mi número personal? Solo si con él recibe cobros de su actividad económica.
+
+¿Y si ya emito factura electrónica por esas ventas? Igual debe registrar el número: son obligaciones distintas.
+
+## Le ayudamos a actualizar su RUT
+
+En GAMA Asesores Contables revisamos su caso, identificamos los números que corresponde registrar y actualizamos sus datos en el RUT. Es un servicio con costo adicional, no incluido en los servicios contables regulares. Escríbanos al WhatsApp 6055-8006 y le cotizamos según su caso, sea o no cliente.
+
+Fuente: Decreto Ejecutivo N.º 45953-H (Alcance N.º 139 a La Gaceta N.º 196, 16 de octubre de 2026); resolución MH-DGT-RES-0037-2026 (La Gaceta N.º 221, 20 de noviembre de 2026); fe de erratas (La Gaceta N.º 229, 3 de diciembre de 2026); artículos 83 y 150 del Código de Normas y Procedimientos Tributarios.`,
         },
         {
           id: 15,
@@ -1748,47 +1762,61 @@ Sources: Ministerio de Hacienda, Annexes and Structures v4.4 (adjustment log of 
           id: 14,
                   category: "Tax Administration",
           date: "October 20, 2026",
-          title: "Mandatory registration of SINPE Móvil numbers with the Tax Authority: what you need to know and how to prepare",
-          summary: "Executive Decree No. 45953-H requires taxpayers who collect payments through SINPE Móvil in their business to register their numbers in the RUT. We explain who is affected, the deadlines, the penalty and what to do now.",
-          content: `On October 16, 2026, Executive Decree No. 45953-H was published in Supplement No. 139 to La Gaceta No. 196. It amends the Tax Procedure Regulations (Decree No. 38277-H) and creates a new formal obligation: registering with the Ministry of Finance (Hacienda) the SINPE Móvil phone numbers used to collect payments in an economic activity. The decree is in force since its publication.
+          title: "SINPE Móvil in the tax registry: in force January 18, 2027, deadline January 18, 2028",
+          summary: "Resolution MH-DGT-RES-0037-2026 now sets how and when to register in TRIBU-CR the SINPE Móvil numbers used to collect payments. Who is affected, the corrected deadlines, the penalty and what to do.",
+          content: `Updated December 28, 2026. The pending resolution has been published: MH-DGT-RES-0037-2026, in La Gaceta No. 221 of November 20, 2026. It takes effect on January 18, 2027 and was corrected by an errata notice in La Gaceta No. 229 of December 3, 2026.
 
-## What does the decree provide?
+## What is required?
 
-A new subsection 3) is added to Article 22 of the Tax Procedure Regulations. Taxpayers who use SINPE Móvil as a payment method in their economic activity must register in the Single Taxpayer Registry (RUT) the phone number or numbers linked to a bank account, both when they register and when they update their data, as established by a general resolution of the Tax Administration.
+Executive Decree No. 45953-H added to Article 22 of the Tax Procedure Regulations the duty to register in the Single Taxpayer Registry (RUT) every SINPE Móvil number used as a payment method in an economic activity. The resolution adds the field to the registration and data-update forms. It is done through TRIBU-CR or in person.
 
 ## Who is affected?
 
-Any individual or legal entity that receives payments for its business, profession or service through SINPE Móvil: shops, independent professionals, entrepreneurs, service providers, rentals and sales through social media. What matters is not the size of the business but that the number is used to collect payments within the economic activity. A number used only for personal purposes is outside the scope.
+Individuals and companies that collect for their business, profession or services through SINPE Móvil: shops, independent professionals, entrepreneurs, service providers, rentals and social media sales. There is no cap on the number of lines: register every one used to collect. A strictly personal number is outside the scope; a mixed-use number that also receives business payments must be registered.
 
-## Why is Hacienda doing this?
+## Deadlines
 
-The decree itself explains it: as of May 2026 there were 4,801,297 active SINPE Móvil subscriptions, and roughly ₡12.5 trillion was transacted through this channel in 2025. Hacienda aims to identify and cross-check electronic collections against what each taxpayer reports.
+If you are already registered on January 18, 2027, you have twelve months from that date: until January 18, 2028. If you register from January 18, 2027 on, you add the number at registration. Later changes are reported within the ordinary period for updating RUT data.
 
-## Deadlines: what applies today and what is coming
+Note: the original text counted the twelve months from publication, which led to November 20, 2027. The errata notice corrected this. Articles with the earlier date are still online.
 
-The decree is already in force, but its practical application depends on a general resolution that has not yet been issued. Transitory Provision I sets the following. Hacienda has a maximum of three months from the decree's effective date to adapt the RUT and issue the general resolution, that is, by January 2027 at the latest. Taxpayers who are already registered will have twelve months from the effective date of that resolution to update their information. Those who register afterwards must include their numbers at registration.
+## Penalty
 
-## Penalty for non-compliance
+Non-compliance is sanctioned under Article 83 of the Tax Rules and Procedures Code: 2% of the gross income of the income-tax period preceding the infringement, with a minimum of 3 and a maximum of 100 base salaries. With the base salary of ₡462,200, in force in 2026 and unchanged for 2027, the range is ₡1,386,600 to ₡46,220,000. If gross income is unknown, the rule provides for 10 base salaries (₡4,622,000). Amounts are for reference, since the base salary in force at the time of the infringement applies, and the fine is not automatic: it requires the penalty procedure of Article 150.
 
-Once the deadlines expire, failing to register the numbers is a sanctionable infringement under Article 83 of the Tax Rules and Procedures Code: a fine equal to 2% of the gross income of the income-tax period preceding the infringement, with a minimum of 3 and a maximum of 100 base salaries. With the 2026 base salary (₡462,200), this means a minimum of ₡1,386,600 and a maximum of ₡46,220,000.
+The College of Public Accountants asked for a lower penalty during consultation on the decree. The final rule keeps Article 83.
 
-## What to do now
+## What it is not
 
-Although the deadline to update the RUT is not yet running, it is wise to do the groundwork to avoid last-minute pressure. We recommend the following. First, take an inventory of every SINPE Móvil number you use to collect payments in your business and the bank account each one is linked to. Second, separate personal numbers from business numbers so that the use of each number is consistent with the activity you report. Third, confirm that income received through SINPE Móvil is reflected in your accounting and in your VAT and income tax returns, since the Administration's cross-checks will be simpler. Fourth, watch for Hacienda's general resolution, which will define the exact procedure, the form and the date on which the twelve-month period starts.
+It is not a new tax. No legal limit on the number or amount of transfers is tied to this registration. Registering a number does not give Hacienda open access to your bank accounts: bank secrecy rules still apply. What does change is that the Tax Administration can more easily match collections with reported income.
+
+## What we recommend now
+
+First, list the numbers you collect with, their holder and the linked bank account. Second, separate the business number from your personal one. Third, reconcile SINPE Móvil collections with invoiced sales and your VAT and income tax returns before registering. Fourth, if the business number belongs to a partner, relative or employee while the income belongs to a company, fix that before registering. Fifth, do not wait until January 2028: register once TRIBU-CR enables the field.
 
 ## Frequently asked questions
 
-Do I need to register my number now? Not yet, because Hacienda must first adapt the RUT and issue the general resolution. The prudent course is to prepare the information now.
+Can I register now? Yes. We have checked it: TRIBU-CR already shows the section in the taxpayer registry. The duty applies from January 18, 2027.
 
-If I collect through SINPE Móvil from my personal number, must I register it? If that number receives payments from your economic activity, yes. That is why we recommend separating personal and business numbers.
+Is there a number of transfers below which I need not register? No. The figures of 150 transfers a month or five a day are not in the rules: what matters is whether the number is used to collect for your activity.
 
-What if I have several numbers? You must register every number you use as a payment method in your activity, each linked to its bank account.
+## Link with electronic invoicing
 
-Is this a new tax? No. It is a formal reporting obligation and does not create a tax. It does, however, improve Hacienda's ability to compare what you collect with what you declare.
+Electronic invoices already identify SINPE Móvil payments with code 06, so billed amounts can be compared with collections. A mismatch does not by itself prove unreported sales: credit sales, advances, partial payments, refunds and personal deposits must be reconciled.
 
-If you would like us to review your case, identify the numbers you must register and organize your income before Hacienda issues the resolution, write to us and we will gladly assist you.
+## An open debate on the penalty
 
-Source: Executive Decree No. 45953-H, Supplement No. 139 to La Gaceta No. 196 of October 16, 2026; Article 83 of the Tax Rules and Procedures Code.`,
+Because it is computed on gross income rather than profit, it can weigh heavily on low-margin businesses. In our view, its proportionality is debatable and depends on each case. Until there is a different ruling, comply on time.
+
+Must I register my personal number? Only if it receives payments from your economic activity.
+
+What if I already issue electronic invoices for those sales? You still register the number: these are separate obligations.
+
+## We can update your RUT
+
+GAMA Asesores Contables reviews your case, identifies the numbers to register and updates your RUT data. This service is billed separately and is not part of regular accounting fees. WhatsApp +506 6055-8006 for a quote, whether or not you are a client.
+
+Source: Executive Decree No. 45953-H (Supplement No. 139 to La Gaceta No. 196, October 16, 2026); resolution MH-DGT-RES-0037-2026 (La Gaceta No. 221, November 20, 2026); errata notice (La Gaceta No. 229, December 3, 2026); Articles 83 and 150 of the Tax Rules and Procedures Code.`,
         },
         {
           id: 15,
@@ -2527,47 +2555,41 @@ Registro de Beneficiarios Finales: רישום הבעלים האמיתיים תו
           id: 14,
                   category: "מנהל המסים",
           date: "20 באוקטובר, 2026",
-          title: "חובת רישום מספרי SINPE Móvil ברשות המסים של קוסטה ריקה: מה חשוב לדעת ואיך להתכונן",
-          summary: "צו מס' 45953-H מחייב נישומים הגובים תשלומים דרך SINPE Móvil בפעילותם העסקית לרשום את המספרים במרשם ה-RUT. הסברנו את מי זה מחייב, מהם המועדים, מהי הסנקציה ומה כדאי לעשות כבר עכשיו.",
-          content: `ב-16 באוקטובר 2026 פורסם בנספח מס' 139 לעיתון הרשמי La Gaceta מס' 196 הצו הממשלתי מס' 45953-H, המתקן את תקנות הליך המס (צו מס' 38277-H) וקובע חובה פורמלית חדשה: לרשום במשרד האוצר (Hacienda) את מספרי הטלפון של SINPE Móvil המשמשים לגביית תשלומים בפעילות עסקית. הצו בתוקף מיום פרסומו.
+          title: "SINPE Móvil במרשם הנישומים: בתוקף מ-18 בינואר 2027, מועד אחרון 18 בינואר 2028",
+          summary: "החלטה MH-DGT-RES-0037-2026 קבעה כיצד ומתי לרשום ב-TRIBU-CR את מספרי SINPE Móvil המשמשים לגביית תשלומים: על מי זה חל, המועדים המתוקנים, הקנס ומה לעשות.",
+          content: `עודכן ב-28 בדצמבר 2026. ההחלטה שהייתה צפויה פורסמה: MH-DGT-RES-0037-2026, בעיתון הרשמי La Gaceta מס' 221 מיום 20 בנובמבר 2026. היא נכנסת לתוקף ב-18 בינואר 2027 ותוקנה בהודעת תיקון טעות ב-La Gaceta מס' 229 מיום 3 בדצמבר 2026.
 
-## מה קובע הצו?
+## מה נדרש?
 
-מתווסף סעיף קטן 3) לסעיף 22 בתקנות הליך המס. נישומים המשתמשים ב-SINPE Móvil כאמצעי תשלום בפעילותם העסקית יהיו חייבים לרשום במרשם הנישומים (RUT) את מספר הטלפון או המספרים המקושרים לחשבון בנק, הן בעת ההרשמה והן בעת עדכון פרטים, בהתאם להחלטה כללית של רשות המסים.
+צו מס' 45953-H הוסיף לסעיף 22 בתקנות הליך המס חובה לרשום במרשם הנישומים (RUT) כל מספר SINPE Móvil המשמש כאמצעי תשלום בפעילות עסקית. ההחלטה מוסיפה את השדה לטופסי ההרשמה ועדכון הפרטים. ההליך מתבצע ב-TRIBU-CR או באופן אישי.
 
 ## על מי זה חל?
 
-על כל אדם או תאגיד הגובה תשלומים עבור עסק, מקצוע או שירות דרך SINPE Móvil: חנויות, בעלי מקצוע עצמאיים, יזמים, נותני שירותים, השכרות ומכירות ברשתות חברתיות. הקובע אינו גודל העסק אלא השימוש במספר לגביית תשלומים במסגרת הפעילות העסקית. מספר המשמש למטרות פרטיות בלבד אינו נכלל.
+על יחידים וחברות הגובים תשלומים עבור עסק, מקצוע או שירות דרך SINPE Móvil. אין הגבלה על כמות המספרים. מספר לשימוש פרטי בלבד אינו נכלל; מספר בשימוש מעורב, המקבל גם תשלומים עסקיים, חייב ברישום.
 
-## מדוע Hacienda עושה זאת?
+## מועדים
 
-הצו עצמו מסביר: נכון למאי 2026 היו 4,801,297 מנויים פעילים ב-SINPE Móvil, ובשנת 2025 הועברו בערוץ זה כ-12.5 טריליון קולון. הרשות מבקשת לזהות ולהצליב את הגבייה האלקטרונית עם הדיווחים של כל נישום.
+מי שרשום כבר ב-18 בינואר 2027 רשאי להשלים את הרישום בתוך שנים-עשר חודשים: עד 18 בינואר 2028. מי שנרשם מ-18 בינואר 2027 ואילך מוסיף את המספר בעת ההרשמה.
 
-## מועדים: מה חל היום ומה צפוי
+שימו לב: הנוסח המקורי ספר את שנים-עשר החודשים מיום הפרסום (20 בנובמבר 2027). הודעת התיקון שינתה זאת.
 
-הצו כבר בתוקף, אך יישומו המעשי תלוי בהחלטה כללית שטרם פורסמה. הוראת המעבר הראשונה קובעת: ל-Hacienda עד שלושה חודשים ממועד תחילת הצו להתאים את ה-RUT ולפרסם את ההחלטה הכללית, כלומר לכל המאוחר בינואר 2027. נישומים הרשומים כבר יקבלו שנים-עשר חודשים ממועד תחילת ההחלטה לעדכון המידע. מי שיירשם לאחר מכן יצטרך לכלול את המספרים כבר בהרשמה.
+## קנס
 
-## סנקציה על אי-ציות
+אי-ציות נענש לפי סעיף 83 לקוד כללי ונהלי המס: 2% מההכנסה ברוטו של תקופת המס שקדמה להפרה, בין 3 ל-100 שכרי בסיס. לפי שכר בסיס של ₡462,200 מדובר בין ₡1,386,600 ל-₡46,220,000. אם ההכנסה אינה ידועה: 10 שכרי בסיס (₡4,622,000). הקנס אינו אוטומטי ומחייב את ההליך לפי סעיף 150.
 
-לאחר חלוף המועדים, אי-רישום המספרים מהווה הפרה הניתנת לענישה לפי סעיף 83 לקוד הכללים וההליכים המסוימים: קנס בשיעור 2% מההכנסה ברוטו של תקופת מס ההכנסה שקדמה להפרה, בין 3 ל-100 משכורות בסיס. לפי משכורת הבסיס ל-2026 (462,200 קולון) מדובר בקנס מינימלי של 1,386,600 קולון ומקסימלי של 46,220,000 קולון.
+## מה זה לא
 
-## מה כדאי לעשות כבר עכשיו
+זה אינו מס חדש, והרישום אינו נותן לרשות גישה חופשית לחשבונות הבנק. עם זאת, הוא מקל על הרשות להשוות בין תקבולים לבין ההכנסה המדווחת.
 
-אף שהמועד לעדכון ה-RUT טרם החל, כדאי להקדים את ההכנות. ראשית, ערכו רשימה של כל מספרי SINPE Móvil שבהם אתם גובים בעסק ושל חשבון הבנק המקושר לכל אחד. שנית, הפרידו בין מספרים פרטיים למספרים עסקיים. שלישית, ודאו שהכנסות שהתקבלו דרך SINPE Móvil משתקפות בהנהלת החשבונות ובדוחות המע״מ ומס ההכנסה. רביעית, עקבו אחר ההחלטה הכללית של Hacienda שתקבע את ההליך המדויק, הטופס ומועד תחילת תקופת שנים-עשר החודשים.
+## מה מומלץ לעשות עכשיו
 
-## שאלות נפוצות
+ערכו רשימה של המספרים, בעליהם וחשבון הבנק המקושר; הפרידו בין מספר עסקי לפרטי; והתאימו את התקבולים לחשבוניות ולדוחות המע״מ ומס ההכנסה.
 
-האם עליי לרשום את המספר כבר עכשיו? עדיין לא, כי Hacienda צריכה קודם להתאים את ה-RUT ולפרסם את ההחלטה הכללית. מומלץ להכין את המידע כבר עכשיו.
+בדקנו: TRIBU-CR כבר כולל את הסעיף לרישום.
 
-אם אני גובה מהמספר הפרטי שלי, האם עליי לרשום אותו? אם המספר מקבל תשלומים מהפעילות העסקית, כן. לכן מומלץ להפריד בין מספרים פרטיים לעסקיים.
+נשמח לעדכן עבורכם את ה-RUT. זהו שירות בתשלום נוסף; פנו אלינו להצעת מחיר: WhatsApp +506 6055-8006.
 
-מה אם יש לי כמה מספרים? יש לרשום כל מספר המשמש כאמצעי תשלום בפעילות, כל אחד מקושר לחשבון הבנק שלו.
-
-האם זהו מס חדש? לא. זו חובת דיווח פורמלית ואינה יוצרת מס, אך היא משפרת את יכולת הרשות להשוות בין מה שנגבה למה שמדווח.
-
-אם תרצו שנבדוק את המקרה שלכם, נזהה את המספרים שיש לרשום ונסדר את ההכנסות לפני פרסום ההחלטה, פנו אלינו ונשמח לסייע.
-
-מקור: צו ממשלתי מס' 45953-H, נספח 139 ל-La Gaceta מס' 196 מיום 16 באוקטובר 2026; סעיף 83 לקוד הכללים וההליכים המסוימים.`,
+מקור: צו ממשלתי 45953-H; החלטה MH-DGT-RES-0037-2026 (La Gaceta מס' 221); תיקון טעות (La Gaceta מס' 229); סעיפים 83 ו-150 לקוד כללי ונהלי המס.`,
         },
         {
           id: 15,

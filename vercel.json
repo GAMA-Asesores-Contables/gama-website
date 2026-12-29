@@ -33,6 +33,56 @@
       ],
       "destination": "https://gamacpa-asesores.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/sinpe",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=facebook&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-wa",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-li",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=linkedin&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-en",
+      "destination": "/en/news/registro-sinpe-movil-rut-2027/?utm_source=facebook&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-en-wa",
+      "destination": "/en/news/registro-sinpe-movil-rut-2027/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe/",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=facebook&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-wa/",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-li/",
+      "destination": "/blog/registro-sinpe-movil-hacienda.html?utm_source=linkedin&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-en/",
+      "destination": "/en/news/registro-sinpe-movil-rut-2027/?utm_source=facebook&utm_medium=social&utm_campaign=sinpe-movil-2027",
+      "permanent": false
+    },
+    {
+      "source": "/sinpe-en-wa/",
+      "destination": "/en/news/registro-sinpe-movil-rut-2027/?utm_source=whatsapp&utm_medium=mensaje&utm_campaign=sinpe-movil-2027",
+      "permanent": false
     }
   ],
   "headers": [
