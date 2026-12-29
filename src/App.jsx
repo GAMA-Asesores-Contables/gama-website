@@ -950,6 +950,56 @@ Si desea que revisemos su planilla o proyectemos su impuesto de 2027, escríbano
 
 Fuente: Decreto Ejecutivo N.º 46032-H, Alcance N.º 173 a La Gaceta N.º 241 del 21 de diciembre de 2026; Ley del Impuesto sobre la Renta N.º 7092, artículos 15, 33 y 34.`,
         },
+        {
+          id: 17,
+          category: "Administración Tributaria",
+          date: "28 de diciembre, 2026",
+          title: "Buzón Hacendario: qué cambia en sus notificaciones con Hacienda desde 2027",
+          summary: "Desde el 1 de enero de 2027, Hacienda deposita sus notificaciones en el buzón de TRIBU-CR. Vea cómo se cuentan los plazos, cuándo puede usar un correo y qué hacer antes de fin de año.",
+          content: `Durante años, muchos contribuyentes esperaron las comunicaciones de Hacienda en su correo. A partir del 1 de enero de 2027 la regla cambia: el documento se deposita en el Buzón Hacendario, dentro de la Oficina Virtual (OVi) de TRIBU-CR, y le corresponde al contribuyente ir a revisarlo.
+
+## La base legal
+
+• Ley N.º 10982 (Alcance N.º 153 a La Gaceta N.º 218, 17 de noviembre de 2026): reforma los artículos 134 y 137 del Código de Normas y Procedimientos Tributarios.
+• Resolución MH-DGT-RES-0043-2026 (Alcance N.º 168 a La Gaceta N.º 237, 15 de diciembre de 2026): lineamientos de implementación.
+• Vigencia de ambas en este tema: 1 de enero de 2027.
+
+## Cómo funciona
+
+La Administración asigna de oficio un buzón a cada obligado tributario; no hay que solicitarlo. Cuando deposita un documento, envía una alerta por mensaje de texto o correo a los datos registrados. Esa alerta es informativa: si no llega, la notificación sigue siendo válida.
+
+## Cómo se cuentan los plazos
+
+Usted queda notificado el día hábil siguiente al depósito, y el plazo empieza a correr el día hábil siguiente a la notificación. Por ejemplo, si un requerimiento se deposita el lunes 4 de enero de 2027, se tiene por notificado el martes 5 y el plazo corre desde el miércoles 6.
+
+## ¿Desaparece el correo electrónico?
+
+No del todo. En procedimientos de determinación o sancionadores, en las gestiones del artículo 43 del Código y en su fase recursiva, usted puede señalar un correo para las notificaciones futuras de ese procedimiento, mediante solicitud individual en la OVi. Si el correo rebota por causa imputable a usted, la notificación pasa al buzón.
+
+La solicitud se firma con firma digital. Sin ella, puede usarse firma autógrafa con las formalidades del artículo 4 de la resolución. La cuenta que señale debe estar activa y con espacio: los filtros, el correo no deseado o el buzón lleno son riesgo del contribuyente.
+
+## Situaciones particulares
+
+• Procedimientos anteriores con fax u otro medio físico: se previene señalar un correo en 10 días hábiles; si no se cumple, se notifica en el buzón.
+• Otras administraciones tributarias: la ley les da 36 meses para implementar el buzón.
+• Dificultades de acceso tecnológico: hay apoyo presencial en kioscos y oficinas de Tributación.
+
+## Quién debe revisar el buzón
+
+El obligado tributario. La resolución le asigna el deber de mantener el acceso habilitado y revisar los mensajes; no consultarlos no detiene la notificación. Quien prefiera apoyarse en un profesional puede contratar esa revisión; en GAMA Asesores Contables ofrecemos el servicio, con alcance y honorarios según cada caso.
+
+## Qué hacer antes del 1 de enero
+
+• Ingrese a ovitribucr.hacienda.go.cr y confirme que su usuario funciona.
+• Verifique su correo y celular en la OVi y en el Registro Único Hacendario.
+• En sociedades, confirme quién tiene acceso: representante legal o persona autorizada.
+• Defina por escrito quién revisa el buzón, con qué frecuencia y quién da respuesta.
+• Lleve un control de fecha de depósito, fecha de notificación y vencimiento.
+
+En GAMA Asesores Contables podemos ayudarle a ordenar este control. Escríbanos al 6055-8006 o al 8896-9883.
+
+Este artículo es informativo y no sustituye el análisis de cada caso. Fuentes: Ley N.º 10982; Resolución MH-DGT-RES-0043-2026; Código de Normas y Procedimientos Tributarios, artículos 134 y 137.`,
+        },
       ],
     },
     faq: {
@@ -1866,6 +1916,56 @@ If you would like us to review your payroll or project your 2027 tax, write to u
 
 Sources: Executive Decree No. 46032-H, Supplement No. 173 to La Gaceta No. 241 of December 21, 2026; Income Tax Law No. 7092, Articles 15, 33 and 34.`,
         },
+        {
+          id: 17,
+          category: "Tax Administration",
+          date: "December 28, 2026",
+          title: "Costa Rica’s tax mailbox: how Tax Administration notices change in 2027",
+          summary: "From January 1, 2027, tax notices are posted to your TRIBU-CR mailbox. See how deadlines are counted, when you may use email, and what to do before year-end.",
+          content: `For years, many taxpayers waited for the Tax Administration to write to their email. From January 1, 2027 the rule changes: documents are posted to the tax mailbox (Buzón Hacendario) inside the TRIBU-CR Virtual Office (OVi), and it is up to the taxpayer to check it.
+
+## Legal basis
+
+• Law No. 10982 (Supplement No. 153 to La Gaceta No. 218, November 17, 2026): amends Articles 134 and 137 of the Tax Rules and Procedures Code.
+• Resolution MH-DGT-RES-0043-2026 (Supplement No. 168 to La Gaceta No. 237, December 15, 2026): implementing guidelines.
+• Both take effect on this matter on January 1, 2027.
+
+## How it works
+
+The Administration automatically assigns a mailbox to every taxpayer; no application is needed. When it posts a document, it sends a text or email alert to your registered details. The alert is informative only: if it never arrives, the notification is still valid.
+
+## How deadlines are counted
+
+You are considered notified on the business day after posting, and the term starts on the business day after notification. For example, a request posted on Monday, January 4, 2027 is deemed notified on Tuesday the 5th, and the term runs from Wednesday the 6th.
+
+## Is email gone?
+
+Not entirely. In assessment and penalty proceedings, in filings under Article 43 of the Code and in their appeal stage, you may designate an email address for future notices in that proceeding, by individual request in the OVi. If the email bounces for reasons attributable to you, the notice goes to the mailbox.
+
+The request is signed with a digital signature. Without one, a handwritten signature may be used following the formalities in Article 4 of the resolution. The account must be active and have space: filters, spam folders and full inboxes are at the taxpayer’s risk.
+
+## Special situations
+
+• Older proceedings with fax or other physical means: you will be asked to designate an email within 10 business days; otherwise notices go to the mailbox.
+• Other tax administrations: the law gives them 36 months to implement the mailbox.
+• Trouble accessing technology: in-person help is available at kiosks and tax offices.
+
+## Who must check the mailbox
+
+The taxpayer. The resolution makes you responsible for keeping access enabled and reviewing messages; not reading them does not stop the notification. Taxpayers who prefer professional support can have this review done for them; GAMA Asesores Contables offers this service, with scope and fees set case by case.
+
+## What to do before January 1
+
+• Go to ovitribucr.hacienda.go.cr and confirm that your user works.
+• Check your email and mobile number in the OVi and in the Registro Único Hacendario.
+• For companies, confirm who has access: the legal representative or an authorized person.
+• Put in writing who checks the mailbox, how often, and who responds.
+• Track posting date, notification date and due date.
+
+GAMA Asesores Contables can help you set up this control. Message us at +506 6055-8006 or +506 8896-9883.
+
+This article is for information only and does not replace a review of your case. Sources: Law No. 10982; Resolution MH-DGT-RES-0043-2026; Tax Rules and Procedures Code, Articles 134 and 137.`,
+        },
       ],
     },
     faq: {
@@ -2594,6 +2694,56 @@ RTBF: 20 ימי עסקים מהרישום או מהקצאת מספר התאגי�
 אם תרצו שנבדוק את תלוש השכר או נעריך את המס ל-2027, כתבו לנו.
 
 מקורות: צו ממשלתי מס' 46032-H, נספח 173 ל-La Gaceta מס' 241 מיום 21 בדצמבר 2026; חוק מס ההכנסה מס' 7092, סעיפים 15, 33 ו-34.`,
+        },
+        {
+          id: 17,
+          category: "מינהל המס",
+          date: "28 בדצמבר, 2026",
+          title: "תיבת הדואר של רשות המס בקוסטה ריקה: מה משתנה בהודעות המס מ-2027",
+          summary: "החל מ-1 בינואר 2027 הודעות המס מופקדות בתיבת הדואר במערכת TRIBU-CR. כך נספרים המועדים, מתי אפשר לקבל הודעות בדוא״ל ומה לעשות לפני סוף השנה.",
+          content: `במשך שנים נישומים רבים ציפו לקבל את הודעות רשות המס בדואר האלקטרוני. מ-1 בינואר 2027 הכלל משתנה: המסמך מופקד ב-Buzón Hacendario, תיבת הדואר המקוונת בתוך המשרד הווירטואלי (OVi) של מערכת TRIBU-CR, ועל הנישום לבדוק אותה.
+
+## הבסיס החוקי
+
+• חוק מס׳ 10982 (תוספת 153 לרשומות La Gaceta מס׳ 218, 17 בנובמבר 2026): מתקן את סעיפים 134 ו-137 לקוד כללי ונהלי המס.
+• החלטה MH-DGT-RES-0043-2026 (תוספת 168 ל-La Gaceta מס׳ 237, 15 בדצמבר 2026): הנחיות היישום.
+• תחילת התוקף בנושא זה: 1 בינואר 2027.
+
+## איך זה עובד
+
+רשות המס מקצה תיבה לכל נישום באופן אוטומטי, ואין צורך להגיש בקשה. כשמופקד מסמך נשלחת התראה במסרון או בדוא״ל לפרטים הרשומים. ההתראה היא לידיעה בלבד: גם אם לא הגיעה, ההודעה תקפה.
+
+## איך נספרים המועדים
+
+ההודעה נחשבת שנמסרה ביום העסקים שלאחר ההפקדה, והמועד מתחיל לרוץ ביום העסקים שלאחר המסירה. לדוגמה, דרישה שהופקדה ביום שני 4 בינואר 2027 נחשבת שנמסרה ביום שלישי 5, והמועד נספר מיום רביעי 6.
+
+## האם הדוא״ל מתבטל?
+
+לא לגמרי. בהליכי שומה או הליכי עיצום, בבקשות לפי סעיף 43 לקוד ובשלב הערעור שלהם, אפשר לציין כתובת דוא״ל להודעות העתידיות באותו הליך, בבקשה נפרדת דרך ה-OVi. אם ההודעה חוזרת מסיבה התלויה בנישום, היא עוברת לתיבה.
+
+על הבקשה חותמים בחתימה דיגיטלית. בהיעדרה אפשר לחתום ידנית לפי הדרישות בסעיף 4 להחלטה. החשבון חייב להיות פעיל ובעל מקום פנוי: מסננים, דואר זבל או תיבה מלאה הם באחריות הנישום.
+
+## מצבים מיוחדים
+
+• הליכים ישנים שבהם צוין פקס או אמצעי פיזי אחר: תינתן דרישה לציין דוא״ל בתוך 10 ימי עסקים; אחרת ההודעות יופקדו בתיבה.
+• רשויות מס אחרות: החוק נותן להן 36 חודשים ליישום.
+• קושי בגישה לטכנולוגיה: יש סיוע פרונטלי בעמדות ובמשרדי רשות המס.
+
+## מי צריך לבדוק את התיבה
+
+הנישום. ההחלטה מטילה עליו לשמור על גישה פעילה ולעיין בהודעות; אי-קריאה אינה עוצרת את המסירה. מי שמעדיף ליווי מקצועי יכול להזמין את הבדיקה כשירות; GAMA Asesores Contables מציעה שירות זה, בהיקף ובתעריף לפי כל מקרה.
+
+## מה לעשות לפני 1 בינואר
+
+• היכנסו אל ovitribucr.hacienda.go.cr וודאו שהמשתמש שלכם פועל.
+• בדקו את הדוא״ל והטלפון הנייד ב-OVi וב-Registro Único Hacendario.
+• בחברות: ודאו למי יש גישה, לנציג החוקי או לאדם מורשה.
+• קבעו בכתב מי בודק את התיבה, באיזו תדירות ומי משיב.
+• נהלו מעקב אחר תאריך ההפקדה, תאריך המסירה והמועד האחרון.
+
+ב-GAMA Asesores Contables נוכל לעזור לכם לסדר את המעקב. כתבו לנו: ‎+506 6055-8006 או ‎+506 8896-9883.
+
+מאמר זה נועד למידע בלבד ואינו תחליף לבחינת כל מקרה. מקורות: חוק 10982; החלטה MH-DGT-RES-0043-2026; קוד כללי ונהלי המס, סעיפים 134 ו-137.`,
         },
       ],
     },
@@ -4357,6 +4507,11 @@ export default function App() {
       <Navbar lang={lang} setLang={setLang} section={section} setSection={(s)=>{ setSection(s); setArticleId(null); setNewsSlug(null); }}/>
 
       <main style={{ paddingTop: section === "home" ? 36 : 108 }}>
+        {lang === "he" && (section === "blog" || section === "news") && (
+          <div dir="rtl" style={{ marginTop:12, padding:"10px 5%", background:"#f2e485", color:"#051e57", textAlign:"center", fontFamily:"'Montserrat',sans-serif", fontSize:"0.85rem", fontWeight:600 }}>
+            תרגום לנוחות הקוראים בלבד. בכל מקרה של אי-התאמה, הגרסה בספרדית היא הקובעת.
+          </div>
+        )}
         {renderSection()}
       </main>
 

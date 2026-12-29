@@ -15,6 +15,61 @@
 
 export const NEWS = [
   {
+    "slug": "buzon-hacendario-2027-costa-rica",
+    "date": "2026-12-28",
+    "validUntil": "2027-12-31",
+    "image": "/noticias/buzon-hacendario-2027-costa-rica.jpg",
+    "og": "/noticias/og/buzon-hacendario-2027-costa-rica.jpg",
+    "es": {
+      "category": "Administración Tributaria",
+      "title": "Hacienda notificará por el Buzón Hacendario desde el 1 de enero de 2027",
+      "summary": "La Ley N.º 10982 y la resolución MH-DGT-RES-0043-2026 convierten el buzón de TRIBU-CR en el medio de notificación de Tributación. El plazo corre aunque usted no abra el documento.",
+      "body": [
+        "La Ley N.º 10982 establece el Buzón Hacendario de TRIBU-CR como el medio de notificación de la Administración Tributaria, con las excepciones que la misma norma señala. La Dirección General de Tributación publicó sus lineamientos mediante la resolución MH-DGT-RES-0043-2026.",
+        "## Lo esencial",
+        [
+          "La notificación se tiene por hecha el día hábil siguiente al depósito en el buzón.",
+          "El plazo corre desde el día hábil siguiente a la notificación.",
+          "La alerta por correo o mensaje de texto es informativa; no es la notificación.",
+          "En algunos procedimientos se puede señalar un correo para recibir las notificaciones."
+        ],
+        "## ¿Qué debe hacer?",
+        "Antes del 1 de enero confirme que puede ingresar a la Oficina Virtual y actualice su correo y celular. Revisar el buzón periódicamente es responsabilidad de cada contribuyente.",
+        "La explicación completa, con un ejemplo del cómputo de plazos, está en nuestro blog."
+      ],
+      "source": {
+        "label": "Resolución MH-DGT-RES-0043-2026, Alcance N.º 168 a La Gaceta N.º 237 (15 de diciembre de 2026)",
+        "url": "https://www.imprentanacional.go.cr/pub/2026/12/15/ALCA168_15_12_2026.pdf"
+      },
+      "imageAlt": "Aviso de GAMA sobre el Buzón Hacendario de TRIBU-CR, vigente desde el 1 de enero de 2027"
+    },
+    "en": {
+      "image": "/noticias/buzon-hacendario-2027-costa-rica-en.jpg",
+      "og": "/noticias/og/buzon-hacendario-2027-costa-rica-en.jpg",
+      "category": "Tax Administration",
+      "title": "Costa Rica: tax notices move to the TRIBU-CR mailbox on January 1, 2027",
+      "summary": "Law No. 10982 and resolution MH-DGT-RES-0043-2026 make the TRIBU-CR mailbox the Tax Administration’s means of notification. Deadlines run even if you never open the document.",
+      "body": [
+        "Law No. 10982 makes the TRIBU-CR tax mailbox (Buzón Hacendario) the Tax Administration’s means of notification, subject to the exceptions set by law. The General Tax Directorate issued the implementing guidelines in resolution MH-DGT-RES-0043-2026.",
+        "## The essentials",
+        [
+          "You are considered notified on the business day after the document is posted to the mailbox.",
+          "Deadlines run from the business day after notification.",
+          "The email or text alert is informative only; it is not the notification.",
+          "In certain proceedings you may designate an email address for notifications."
+        ],
+        "## What should you do?",
+        "Before January 1, make sure you can log in to the Virtual Office and update your email and mobile number. Checking the mailbox regularly is each taxpayer’s responsibility.",
+        "The full explanation, including a worked example of how deadlines are counted, is on our blog."
+      ],
+      "source": {
+        "label": "Resolution MH-DGT-RES-0043-2026, Supplement No. 168 to La Gaceta No. 237 (December 15, 2026)",
+        "url": "https://www.imprentanacional.go.cr/pub/2026/12/15/ALCA168_15_12_2026.pdf"
+      },
+      "imageAlt": "GAMA notice about the TRIBU-CR tax mailbox, effective January 1, 2027"
+    }
+  },
+  {
     "slug": "tramos-impuesto-renta-2027-costa-rica",
     "date": "2026-12-22",
     "validUntil": "2027-12-31",
