@@ -4147,9 +4147,9 @@ const SocialIcons = {
 
 const SOCIAL_LINKS = [
   { label:"Facebook",  href:"https://www.facebook.com/GAMA.AsesoresContables.CPA/",       icon:SocialIcons.facebook  },
-  { label:"Instagram", href:"https://www.instagram.com/gama.asesorescontables/",                icon:SocialIcons.instagram },
-  { label:"LinkedIn",  href:"https://www.linkedin.com/in/gustavomongecpa/",      icon:SocialIcons.linkedin  },
-  { label:"TikTok",    href:"https://www.tiktok.com/@gama.asesorescontables",                   icon:SocialIcons.tiktok    },
+  { label:"Instagram", href:"https://www.instagram.com/gamaasesorescontables/",                icon:SocialIcons.instagram },
+  { label:"LinkedIn",  href:"https://www.linkedin.com/company/gama-asesores-contables/",      icon:SocialIcons.linkedin  },
+  { label:"TikTok",    href:"https://www.tiktok.com/@gamaasesorescontables",                   icon:SocialIcons.tiktok    },
 ];
 
 function TopBar({ lang }) {

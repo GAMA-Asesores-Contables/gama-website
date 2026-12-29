@@ -31,9 +31,9 @@ export const OFFICES = {
 
 export const SOCIAL = [
   "https://www.facebook.com/GAMA.AsesoresContables.CPA/",
-  "https://www.instagram.com/gama.asesorescontables/",
-  "https://www.linkedin.com/in/gustavomongecpa/",
-  "https://www.tiktok.com/@gama.asesorescontables",
+  "https://www.instagram.com/gamaasesorescontables/",
+  "https://www.linkedin.com/company/gama-asesores-contables/",
+  "https://www.tiktok.com/@gamaasesorescontables",
 ];
 
 export const COLORS = { navy: "#051e57", gold: "#b38d47", cream: "#f8f7f4", ink: "#3d3830" };
