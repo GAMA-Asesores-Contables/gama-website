@@ -188,7 +188,7 @@
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/noticias/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/"/>
@@ -197,12 +197,30 @@
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/en/news/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/"/>
+  </url>
+  <url>
+    <loc>https://gamacpa-asesores.com/noticias/impuesto-personas-juridicas-2027-costa-rica/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/impuesto-personas-juridicas-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/impuesto-personas-juridicas-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/impuesto-personas-juridicas-2027-costa-rica/"/>
+  </url>
+  <url>
+    <loc>https://gamacpa-asesores.com/en/news/impuesto-personas-juridicas-2027-costa-rica/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://gamacpa-asesores.com/noticias/impuesto-personas-juridicas-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gamacpa-asesores.com/en/news/impuesto-personas-juridicas-2027-costa-rica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gamacpa-asesores.com/noticias/impuesto-personas-juridicas-2027-costa-rica/"/>
   </url>
   <url>
     <loc>https://gamacpa-asesores.com/noticias/registro-sinpe-movil-rut-2027/</loc>

@@ -15,6 +15,77 @@
 
 export const NEWS = [
   {
+    "slug": "impuesto-personas-juridicas-2027-costa-rica",
+    "date": "2026-12-29",
+    "validUntil": "2027-02-01",
+    "image": "/noticias/impuesto-personas-juridicas-2027-costa-rica.jpg",
+    "og": "/noticias/og/impuesto-personas-juridicas-2027-costa-rica.jpg",
+    "es": {
+      "category": "Sociedades",
+      "title": "Impuesto a las personas jurídicas 2027: con declaraciones de renta pendientes no podrá pagarlo",
+      "summary": "El impuesto vence el lunes 1 de febrero de 2027. Si la sociedad debe declaraciones de renta, Hacienda no le habilita el cobro.",
+      "body": [
+        "Si la sociedad tiene declaraciones de renta pendientes, Hacienda no le habilita el cobro del impuesto a las personas jurídicas (Ley 9428). Sin poder pagarlo, queda morosa.",
+        "## Plazo 2027",
+        "El pago se realiza durante los primeros 30 días del año. Como el 31 de enero de 2027 cae domingo, vence el lunes 1 de febrero.",
+        "## ¿Cuánto paga su sociedad?",
+        [
+          "Sociedad inactiva (sin actividad lucrativa): ₡69.330.",
+          "Ingresos brutos menores a 120 salarios base: ₡115.550.",
+          "De 120 a menos de 280 salarios base: ₡138.660.",
+          "280 salarios base o más: ₡231.100."
+        ],
+        "Están exentas las micro y pequeñas empresas inscritas en el MEIC y los pequeños y medianos productores agropecuarios inscritos en el MAG.",
+        "## ¿Qué pasa si no se paga?",
+        [
+          "Intereses y sanciones.",
+          "El Registro Nacional no emite personería ni inscribe documentos de la sociedad.",
+          "No puede contratar con el Estado.",
+          "Con tres periodos consecutivos sin pagar procede la disolución."
+        ],
+        "Póngase al día desde ahora. Revisamos su sociedad: WhatsApp 6055-8006."
+      ],
+      "imageAlt": "Aviso de GAMA sobre el impuesto a las personas jurídicas 2027",
+      "source": {
+        "label": "Ministerio de Hacienda, comunicado CP-04-2025 (tarifas, exenciones y disolución)",
+        "url": "https://www.hacienda.go.cr/docs/CP042025.pdf"
+      }
+    },
+    "en": {
+      "image": "/noticias/impuesto-personas-juridicas-2027-costa-rica-en.jpg",
+      "og": "/noticias/og/impuesto-personas-juridicas-2027-costa-rica-en.jpg",
+      "category": "Companies",
+      "title": "Costa Rica Legal Entity Tax 2027: it cannot be paid while income tax returns are outstanding",
+      "summary": "The tax is due Monday, February 1, 2027. If a company owes income tax returns, the Tax Authority does not release it for payment.",
+      "body": [
+        "If a company has income tax returns outstanding, the Tax Authority does not release the Legal Entity Tax (Law 9428) for payment. Unable to pay it, the company falls into arrears.",
+        "## 2027 deadline",
+        "The tax is paid within the first 30 days of the year. Since January 31, 2027 is a Sunday, it is due on Monday, February 1.",
+        "## How much does your company pay?",
+        [
+          "Inactive company (no business activity): ₡69,330.",
+          "Gross income under 120 base salaries: ₡115,550.",
+          "120 to under 280 base salaries: ₡138,660.",
+          "280 base salaries or more: ₡231,100."
+        ],
+        "Micro and small companies registered with MEIC and small and medium farmers registered with MAG are exempt.",
+        "## What if it is not paid?",
+        [
+          "Interest and penalties.",
+          "The National Registry will not certify legal standing or register the company's documents.",
+          "The company cannot contract with the State.",
+          "Three consecutive unpaid periods lead to dissolution."
+        ],
+        "Get up to date now. We can review your company: WhatsApp +506 6055-8006."
+      ],
+      "imageAlt": "GAMA notice on the 2027 Legal Entity Tax",
+      "source": {
+        "label": "Ministry of Finance, press release CP-04-2025 (rates, exemptions and dissolution)",
+        "url": "https://www.hacienda.go.cr/docs/CP042025.pdf"
+      }
+    }
+  },
+  {
     "slug": "registro-sinpe-movil-rut-2027",
     "date": "2026-12-28",
     "validUntil": "2028-01-18",
